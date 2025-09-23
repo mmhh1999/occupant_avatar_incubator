@@ -1,4 +1,4 @@
-# IRIS Project Development Notes and Team Sharing  
+# Project Development Notes and Team Sharing  
 
 
 
@@ -93,3 +93,4 @@
   - Extension: portals + HDR sky → daylight-aware relighting  
 
 ---
+
